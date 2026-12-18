@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>褔利影院一区_褔利影院一区在线选座_褔利影院一区最新排片</title>
+<meta name="description" content="褔利影院一区品牌官网，提供最新排片查询、在线选座购票、会员权益、观影指南与影院地址交通信息，打造舒适便捷的观影体验。">
+<meta name="keywords" content="褔利影院一区,褔利影院一区在线选座,褔利影院一区最新排片,影院会员">
+<meta property="og:title" content="褔利影院一区_褔利影院一区在线选座_褔利影院一区最新排片">
+<meta property="og:description" content="褔利影院一区品牌官网，提供最新排片查询、在线选座购票、会员权益与观影指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.fuli-cinema-1qu.example/">
+<style>
+  :root{
+    --brand:#1f4d7a;
+    --brand-2:#2f7fb5;
+    --brand-3:#7fc4e8;
+    --accent:#e8a33d;
+    --ink:#152430;
+    --ink-2:#3d5466;
+    --line:#d8e3ec;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(21,36,48,.08);
+    --shadow-lg:0 18px 44px rgba(21,36,48,.14);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.95rem,.55vw + .8rem,1.05rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.3vw,1.2rem)}
+  p{margin:0 0 1em}
+  ul{margin:0 0 1em;padding-left:1.15em}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  /* header */
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+  .skip:focus{left:1em;top:1em}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:2.1rem;height:2.1rem;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+    box-shadow:0 4px 12px rgba(31,77,122,.3);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.5em .8em;border-radius:10px;color:var(--ink-2);
+    font-size:.94rem;font-weight:600;transition:.22s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#eaf3fa;color:var(--brand)}
+  nav.main a[aria-current="true"]{color:#fff;background:var(--brand)}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    border-radius:10px;padding:.5em .85em;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  .nav-toggle:hover{background:var(--brand-2)}
+  .top-actions{display:flex;gap:.5rem;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+    border:1px solid transparent;border-radius:999px;
+    padding:.6em 1.25em;font-weight:700;font-size:.94rem;cursor:pointer;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(31,77,122,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,77,122,.34);color:#fff}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+  .btn-ghost:hover{background:#eaf3fa;border-color:var(--brand-3);transform:translateY(-2px)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 82% -12%,rgba(127,196,232,.45),transparent 60%),
+      radial-gradient(760px 420px at 4% 108%,rgba(232,163,61,.24),transparent 62%),
+      linear-gradient(160deg,#eef6fc 0%,#dcecf7 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 -1px 0;height:84px;
+    background:linear-gradient(180deg,transparent,var(--bg));
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+    padding:3.4rem 0 4.2rem;position:relative;z-index:2;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:.5em;
+    background:#fff;border:1px solid var(--brand-3);color:var(--brand);
+    border-radius:999px;padding:.35em .95em;font-size:.82rem;font-weight:700;
+    box-shadow:0 4px 14px rgba(31,77,122,.1);
+  }
+  .badge .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+  .hero h1{margin-top:1rem}
+  .hero h1 span{color:var(--brand);position:relative}
+  .hero h1 span::after{
+    content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+    background:rgba(232,163,61,.32);border-radius:4px;z-index:-1;
+  }
+  .lead{font-size:1.06rem;color:var(--ink-2);max-width:46ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.2rem}
+  .stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:1.2rem 0 0}
+  .stats li{min-width:96px}
+  .stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+  .stats span{font-size:.84rem;color:var(--ink-2)}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    border-radius:22px;box-shadow:var(--shadow-lg);
+    border:6px solid #fff;aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .float-card{
+    position:absolute;left:-8%;bottom:-6%;background:#fff;border-radius:14px;
+    padding:.85rem 1.1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+    font-size:.86rem;
+  }
+  .float-card b{color:var(--brand);display:block;font-size:1rem}
+
+  /* section base */
+  section{padding:3.4rem 0}
+  .sec-head{max-width:64ch;margin-bottom:1.8rem}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.12em;
+    color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .sec-head p{color:var(--ink-2);margin:0}
+  .band{background:#fff;border-block:1px solid var(--line)}
+
+  /* tools */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.5rem;
+  }
+  .search{
+    display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;
+  }
+  .search input{
+    flex:1;width:100%;border:1px solid var(--line);border-radius:999px;
+    padding:.62em 1.05em;font-size:.94rem;font-family:inherit;color:var(--ink);
+    background:#fff;transition:.2s;
+  }
+  .search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,127,181,.14);outline:none}
+  .filters{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.42em 1em;font-size:.88rem;font-weight:600;color:var(--ink-2);
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand)}
+  .chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+
+  /* movie grid */
+  .grid{
+    display:grid;gap:1.4rem;
+    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .26s,box-shadow .26s,border-color .26s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+  .card-media{position:relative;overflow:hidden;background:#dbe8f2}
+  .card-media img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s}
+  .card:hover .card-media img{transform:scale(1.06)}
+  .tag{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+    color:var(--brand);font-size:.76rem;font-weight:800;border-radius:999px;
+    padding:.24em .75em;box-shadow:0 3px 10px rgba(21,36,48,.14);
+  }
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card-body h3{margin:0;font-size:1.06rem}
+  .meta{font-size:.84rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.5em}
+  .meta em{font-style:normal;color:var(--brand-2);font-weight:700}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+  .card-foot{
+    margin-top:auto;display:flex;align-items:center;gap:.5rem;
+    padding-top:.75rem;border-top:1px dashed var(--line);
+  }
+  .like{
+    display:inline-flex;align-items:center;gap:.35em;background:#f3f8fc;
+    border:1px solid var(--line);border-radius:999px;padding:.34em .8em;
+    font-size:.84rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+    transition:.2s;font-family:inherit;
+  }
+  .like:hover{border-color:var(--brand-3);color:var(--brand)}
+  .like.is-liked{background:#fdeeee;border-color:#f0b8b8;color:#c84040}
+  .book-btn{
+    margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:999px;
+    padding:.38em .95em;font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .book-btn:hover{background:var(--brand-2)}
+  .empty{display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .empty.show{display:block}
+
+  /* why cards */
+  .feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.3rem;transition:.25s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+  .feature .ico{
+    width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(140deg,#e8f3fb,#d2e8f6);color:var(--brand);
+    font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+  }
+  .feature h3{margin:0 0 .4rem}
+  .feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+  /* split layout */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+  .split img{border-radius:20px;box-shadow:var(--shadow-lg);width:100%;aspect-ratio:16/11;object-fit:cover}
+  .split .txt p{color:var(--ink-2)}
+  .checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+  .checklist li{
+    position:relative;padding-left:1.9rem;font-size:.94rem;color:var(--ink);
+  }
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.1em;
+    width:1.3rem;height:1.3rem;border-radius:50%;
+    background:var(--brand);color:#fff;font-size:.75rem;
+    display:grid;place-items:center;font-weight:700;
+  }
+
+  /* schedule table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+  thead th{
+    background:#eaf3fa;color:var(--brand);text-align:left;font-weight:800;
+    padding:.85em 1em;white-space:nowrap;border-bottom:1px solid var(--line);
+  }
+  tbody td{padding:.85em 1em;border-bottom:1px solid var(--line);color:var(--ink-2);vertical-align:top}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:#f7fbfe}
+  tbody td strong{color:var(--ink)}
+
+  /* faq */
+  .faq{display:grid;gap:.8rem;max-width:880px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+  .faq-item[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+  .faq-item summary{
+    cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+  }
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{
+    content:"＋";color:var(--brand-2);font-size:1.1rem;font-weight:800;transition:transform .2s;
+  }
+  .faq-item[open] summary::after{content:"－"}
+  .faq-item .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+  /* stats strip */
+  .strip{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:1rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    border-radius:22px;padding:2.2rem 2rem;color:#fff;box-shadow:var(--shadow-lg);
+  }
+  .strip div b{display:block;font-size:1.9rem;line-height:1.2}
+  .strip div span{font-size:.88rem;opacity:.9}
+  .strip div{border-left:3px solid rgba(255,255,255,.35);padding-left:1rem}
+  .strip div:first-child{border-left:0;padding-left:0}
+
+  /* visit */
+  .visit-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem}
+  .info-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.5rem;
+  }
+  .info-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.55em 1.1em;font-size:.93rem}
+  .info-card dt{color:var(--brand);font-weight:700}
+  .info-card dd{margin:0;color:var(--ink-2)}
+  .map-card{
+    background:var(--brand);color:#fff;border-radius:var(--radius);
+    padding:1.6rem 1.5rem;display:flex;flex-direction:column;justify-content:space-between;
+    background:linear-gradient(150deg,var(--brand),#17395c);
+  }
+  .map-card h3{color:#fff}
+  .map-card p{color:rgba(255,255,255,.86);font-size:.93rem}
+  .map-card .btn-ghost{background:#fff;color:var(--brand);border-color:#fff}
+
+  /* footer */
+  footer.site{
+    background:#122a3c;color:#c7d8e5;padding:2.6rem 0 1.4rem;margin-top:2rem;
+  }
+  footer.site a{color:#dceaf5}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+  .foot-note{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    font-size:.82rem;color:#93aec3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* floating */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#122a3c;color:#fff;padding:.72em 1.3em;border-radius:999px;
+    font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+    transition:.3s;z-index:80;box-shadow:var(--shadow-lg);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .totop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    display:grid;place-items:center;box-shadow:var(--shadow-lg);
+    opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3.6rem}
+    .hero-visual{order:-1}
+    .float-card{left:auto;right:.6rem;bottom:.6rem}
+    .split,.visit-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.main ul{gap:.15rem}
+    nav.main a{padding:.5em .65em;font-size:.88rem}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;margin:0;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block;animation:drop .24s ease}
+    nav.main ul{flex-direction:column;gap:.25rem}
+    nav.main a{padding:.7em .9em;font-size:.96rem}
+    .top-actions .btn-ghost{display:none}
+    .hero h1{font-size:1.65rem}
+    .stats{gap:1rem}
+    .stats b{font-size:1.25rem}
+    .strip{padding:1.6rem 1.2rem}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+    .card-body{padding:.8rem .85rem 1rem}
+    .card-body h3{font-size:.98rem}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:2.4rem 0}
+    .float-card{position:static;margin-top:.9rem;display:inline-block}
+  }
+  @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="褔利影院一区 首页">
+      <span class="mark" aria-hidden="true">福</span>褔利影院一区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#advantage">观影体验</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#visit">到店指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <a class="btn btn-primary" href="#schedule">查询排片</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>褔利影院一区 · 城市观影新据点</span>
+        <h1>在<span>褔利影院一区</span>，把好电影看得更清楚</h1>
+        <p class="lead">褔利影院一区以激光放映、沉浸声场与宽适座椅为核心，提供最新排片与在线选座服务，让每一次走进影厅都成为值得期待的夜晚。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#schedule">查看最新排片</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+        <ul class="stats">
+          <li><b>8厅</b><span>不同银幕与制式</span></li>
+          <li><b>10min</b><span>地铁站步行直达</span></li>
+          <li><b>199元起</b><span>年度会员畅看卡</span></li>
+          <li><b>7×14</b><span>营业时间随时选座</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="褔利影院一区宽敞的观影厅内景，排列整齐的座椅与柔和灯光" loading="eager" width="1000" height="750">
+        <div class="float-card">
+          <b>今日推荐场次</b>
+          19:30 巨幕厅 · 余座充足
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCHEDULE / MOVIES -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>今日在映 · 褔利影院一区实时排片清单</h2>
+        <p>这里是褔利影院一区当天的影片与场次总览。你可以按类型筛选，也可以直接输入片名或影厅名称进行快速检索，点击影片了解更多影厅与时长信息。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <label for="searchInput" class="skip">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或影厅…" autocomplete="off">
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按类型筛选影片">
+          <button class="chip is-active" data-type="all" type="button">全部</button>
+          <button class="chip" data-type="科幻" type="button">科幻</button>
+          <button class="chip" data-type="剧情" type="button">剧情</button>
+          <button class="chip" data-type="动画" type="button">动画</button>
+          <button class="chip" data-type="悬疑" type="button">悬疑</button>
+          <button class="chip" data-type="重映" type="button">经典重映</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示全部影片，共 6 部。</p>
+
+      <div class="grid" id="movieGrid"></div>
+      <div class="empty" id="emptyState">没有找到匹配的影片，请更换关键词或清空筛选条件后再试。</div>
+
+      <h3 style="margin-top:2.2rem">场次时间参考</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">褔利影院一区主要影厅场次时间表</caption>
+          <thead>
+            <tr><th scope="col">影厅</th><th scope="col">制式</th><th scope="col">午间场</th><th scope="col">黄金场</th><th scope="col">深夜场</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>巨幕厅 A</strong></td><td>激光 4K + 沉浸声</td><td>13:20</td><td>19:30</td><td>22:10</td></tr>
+            <tr><td><strong>杜比厅 B</strong></td><td>全景声环绕</td><td>12:50</td><td>18:50</td><td>21:40</td></tr>
+            <tr><td><strong>舒适厅 C</strong></td><td>宽排距座椅</td><td>11:40</td><td>20:10</td><td>—</td></tr>
+            <tr><td><strong>亲子厅 D</strong></td><td>低亮度儿童护眼模式</td><td>10:30</td><td>16:00</td><td>—</td></tr>
+            <tr><td><strong>艺术厅 E</strong></td><td>2K 原色校正</td><td>14:40</td><td>19:00</td><td>21:20</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGE -->
+  <section class="band" id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2>为什么观众愿意常来褔利影院一区</h2>
+        <p>从银幕到座椅，从取票到散场，褔利影院一区把细节做进每一个触点。我们把资源集中投在看得见与看不见的地方，让观影体验稳定而持久。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">4K</div>
+          <h3>激光 4K 大银幕</h3>
+          <p>主力影厅采用激光光源放映，画面亮度均匀、暗部细节完整，长时间观影也不易产生视觉疲劳。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">声</div>
+          <h3>沉浸式环绕声场</h3>
+          <p>横纵三面环绕声扬声器布局，配合墙面吸音处理，动作大片的低频与对白层次都能保持清晰分离。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">座</div>
+          <h3>宽排距舒适座椅</h3>
+          <p>排距加大，配合可调节扶手与杯架，中后排视野无遮挡，情侣、亲子与带长辈观影都更从容。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">秒</div>
+          <h3>快速取票通道</h3>
+          <p>线上完成选座后，凭二维码在自助机取票，平均等候时间不到一分钟，不必把时间浪费在排队上。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">享</div>
+          <h3>会员专属活动</h3>
+          <p>会员可参与点映、导演映后交流与主题观影夜，热门档期享有提前选座与优先购票资格。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>环境清洁与新风</h3>
+          <p>每场次结束进行快速清扫，影厅持续新风换气，公共区域保持整洁干燥，适合全家安心前往。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT: story -->
+  <section>
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="褔利影院一区放映厅内观众正在观看大银幕影片" loading="lazy" width="900" height="620">
+      <div class="txt">
+        <span class="eyebrow">About</span>
+        <h2>一间把“看电影”当回事的影院</h2>
+        <p>褔利影院一区自开业以来，一直围绕“好片、好厅、好服务”三条线打磨。我们相信，观众愿意走进影院，是因为大银幕和声场带来的体验无法被其他屏幕替代；而要让这种体验成立，设备之外，更需要稳定的日常运营与细致的现场服务。</p>
+        <p>因此，褔利影院一区的排片会兼顾商业大片与艺术影片，尽量让不同类型的内容在同一周内都有合适的场次。针对亲子观影、情侣约会与团体包场，我们也分别准备了不同的座位区域与配套服务。</p>
+        <ul class="checklist">
+          <li>每周一更新次周排片，热门场次提前七天开放选座</li>
+          <li>艺术厅固定投放经典重映与独立影片，保留原声字幕版本</li>
+          <li>现场设有等候区、自助取票机与影迷留言墙</li>
+          <li>支持无障碍影厅与轮椅席位，需要协助可提前联系</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section class="band" id="member">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Member</span>
+        <h2>褔利影院一区会员权益与观影卡</h2>
+        <p>会员体系围绕“省心”设计：价格、选座、活动三条权益叠加，日常观影频次越高，平均每场的花费越低。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">年</div>
+          <h3>年度畅看卡</h3>
+          <p>199元起，全年指定场次享专属票价，每月另有一次免费换票机会，适合固定每周观影的观众。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">优</div>
+          <h3>提前选座</h3>
+          <p>会员在热门档期可提前开放选座，中后排黄金位置优先保留，避免临时到场只能选择边角座位。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">礼</div>
+          <h3>生日与纪念日福利</h3>
+          <p>生日月可领取爆米花兑换券与专属折扣码，纪念日与主题观影夜也有定向邀请。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">映</div>
+          <h3>点映与映后交流</h3>
+          <p>会员可报名参与新片点映与导演、主演映后交流场次，名额按报名先后发放，现场签到入场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="strip">
+        <div><b>1,200+</b><span>座位总数，覆盖八间影厅</span></div>
+        <div><b>96%</b><span>观众对声画体验给出好评</span></div>
+        <div><b>4.8</b><span>平台综合评分（满分5）</span></div>
+        <div><b>365</b><span>全年无休，节假日正常放映</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="band" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Visit</span>
+        <h2>到店指南 · 地址、交通与营业时间</h2>
+        <p>第一次前往褔利影院一区？先看看下面的信息，包含交通方式、营业时间与购票流程，提前规划能省下不少等待时间。</p>
+      </div>
+      <div class="visit-grid">
+        <div class="info-card">
+          <h3>基本信息</h3>
+          <dl>
+            <dt>影院名称</dt><dd>褔利影院一区</dd>
+            <dt>地址</dt><dd>城市文化路 88 号生活广场 5 层（东侧出入口上电梯直达）</dd>
+            <dt>营业时间</dt><dd>每日 09:00 - 24:00，深夜场散场后可走专用通道</dd>
+            <dt>交通方式</dt><dd>地铁 2 号线文化路站 B 口步行约 10 分钟；公交 15 路、47 路广场东门站下车</dd>
+            <dt>停车信息</dt><dd>地下停车场观影可凭票尾抵 2 小时停车费，车位高峰时段建议提前抵达</dd>
+            <dt>联系电话</dt><dd>400-000-1q00（服务时间 09:00 - 22:00）</dd>
+          </dl>
+          <h3 style="margin-top:1.4rem">购票与取票流程</h3>
+          <ol style="color:var(--ink-2);padding-left:1.2em;font-size:.93rem">
+            <li>在页面排片区选择影片与场次，确认影厅与座位区域。</li>
+            <li>线上完成在线选座并保存取票二维码。</li>
+            <li>到店后在自助取票机扫描二维码，打印实体票。</li>
+            <li>提前 10 分钟进场，凭票券至对应影厅入口检票。</li>
+          </ol>
+        </div>
+        <div class="map-card">
+          <div>
+            <h3>换乘与到场建议</h3>
+            <p>工作日晚间 18:30 至 19:30 为入场高峰，电梯等候时间较长，建议提前 20 分钟到达。亲子厅场次结束较早，适合带小朋友的家庭选择 16:00 前后的场次。</p>
+            <p>团体包场请提前三个工作日联系值班经理确认影厅与场次，褔利影院一区可提供可乐爆米花套餐的团体优惠与专属入场引导。</p>
+          </div>
+          <button class="btn btn-ghost" id="shareBtn" style="align-self:flex-start">分享到店路线</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于褔利影院一区，观众常问的几个问题</h2>
+        <p>以下问题来自客服记录与观众留言，覆盖购票、退改、儿童与会员等场景。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>褔利影院一区的在线选座支持退票吗？</summary>
+          <div class="ans">支持。开场前两小时可在购票记录中申请退票或改签一次，不收取额外手续费；临开场不足两小时的场次因排片已锁定，需联系现场值班人员协助处理。会员改签次数不占用换票额度。</div>
+        </details>
+        <details class="faq-item">
+          <summary>儿童和婴儿观影有什么规定？</summary>
+          <div class="ans">身高不足 1.2 米的儿童由成人陪同可免票入场，但不单独占座，需在购票时勾选亲子入场选项。亲子厅 D 设低亮度护眼模式与减音处理，更适合低龄孩子；常规影厅建议选择靠过道座位并提前告知工作人员。</div>
+        </details>
+        <details class="faq-item">
+          <summary>会员卡能否多人同时使用？</summary>
+          <div class="ans">可以。年度畅看卡的专属票价适用于持卡人及一名同行者，同一场次仅限购买两张优惠票。点映与映后交流场次需本人签到，名额不可转让给他人。</div>
+        </details>
+        <details class="faq-item">
+          <summary>影院可以携带外带食品吗？</summary>
+          <div class="ans">味道浓烈、需要加热或带有明显气味的食品不建议带入影厅。普通零食与饮品可以携带，影厅入口设有临时存放架，贵重物品请自行保管。巨幕厅与杜比厅不建议携带易碎容器。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何包场或举办团体观影活动？</summary>
+          <div class="ans">褔利影院一区提供 40 人以上团体包场服务，可指定影厅、场次与放映内容。请提前三个工作日联系值班经理，确认档期后填写团体登记表，现场按人数统一定制票券与动线引导。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>褔利影院一区</h4>
+        <p style="font-size:.9rem;margin:0">城市文化路 88 号生活广场 5 层<br>每日 09:00 - 24:00 放映</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#schedule">今日排片</a></li>
+          <li><a href="#advantage">观影体验</a></li>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#visit">到店指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>自助服务</h4>
+        <ul>
+          <li><a href="#schedule">在线选座</a></li>
+          <li><a href="#visit">交通与停车</a></li>
+          <li><a href="#faq">退改签说明</a></li>
+          <li><a href="#member">企业包场咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#faq">影迷反馈渠道</a></li>
+          <li><a href="#visit">无障碍观影协助</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 褔利影院一区 · 保留所有权利</span>
+      <span>放映设备：激光 4K / 沉浸声场 · 服务热线 400-000-1q00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var movies = [
+    {id:1,title:"星海边界",type:"科幻",hall:"巨幕厅 A",dur:"132 分钟",rate:"8.6",poster:"https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区巨幕厅放映《星海边界》科幻电影海报",desc:"深空探测船在边界星云遭遇未知信号，一场关于信任的抉择即将展开。",likes:128,tag:"巨幕首映"},
+    {id:2,title:"长夏的灯",type:"剧情",hall:"舒适厅 C",dur:"118 分钟",rate:"8.1",poster:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区舒适厅放映《长夏的灯》剧情电影海报",desc:"一座海港小镇的旧照相机铺，串起三代人关于告别与重逢的记忆。",likes:96,tag:"口碑佳作"},
+    {id:3,title:"风铃小镇奇遇",type:"动画",hall:"亲子厅 D",dur:"95 分钟",rate:"8.4",poster:"https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区亲子厅 D 放映《风铃小镇奇遇》动画电影海报",desc:"一只会唱歌的风铃带着小女孩穿越云端的山谷，寻找失落的节日旋律。",likes:74,tag:"亲子首选"},
+    {id:4,title:"第七个证词",type:"悬疑",hall:"杜比厅 B",dur:"126 分钟",rate:"8.2",poster:"https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区杜比厅 B 放映《第七个证词》悬疑电影海报",desc:"庭审结束前的最后一小时，一份从未提交的证词改变整件案子的走向。",likes:112,tag:"声场强推"},
+    {id:5,title:"旧城放映机",type:"重映",hall:"艺术厅 E",dur:"109 分钟",rate:"8.9",poster:"https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区艺术厅 E 重映《旧城放映机》经典影片海报",desc:"胶片年代的手艺人故事，修复版重映，保留原始配乐与字幕版本。",likes:143,tag:"经典重映"},
+    {id:6,title:"凌晨四号的街区",type:"剧情",hall:"舒适厅 C",dur:"121 分钟",rate:"7.9",poster:"https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=600&q=80",alt:"褔利影院一区舒适厅 C 放映《凌晨四号的街区》剧情电影海报",desc:"夜班出租车司机与三位乘客的黎明前对话，一座城市的心事被慢慢打开。",likes:58,tag:"午夜场"}
+  ];
+
+  var grid = document.getElementById("movieGrid");
+  var note = document.getElementById("resultNote");
+  var empty = document.getElementById("emptyState");
+  var searchInput = document.getElementById("searchInput");
+  var filters = document.getElementById("filters");
+  var activeType = "all";
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g,function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function render(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var list = movies.filter(function(m){
+      var matchType = activeType === "all" || m.type === activeType;
+      var matchKw = !kw || (m.title + m.type + m.hall + m.desc).toLowerCase().indexOf(kw) > -1;
+      return matchType && matchKw;
+    });
+
+    if(list.length === 0){
+      grid.innerHTML = "";
+      empty.classList.add("show");
+      note.textContent = "未找到匹配结果，请尝试其他关键词。";
+      return;
+    }
+    empty.classList.remove("show");
+
+    grid.innerHTML = list.map(function(m){
+      return '<article class="card" data-id="' + m.id + '">' +
+        '<div class="card-media">' +
+          '<img src="' + m.poster + '" alt="' + esc(m.alt) + '" loading="lazy" width="600" height="800">' +
+          '<span class="tag">' + esc(m.tag) + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + esc(m.title) + '</h3>' +
+          '<div class="meta"><em>' + esc(m.type) + '</em><span>' + esc(m.hall) + '</span><span>' + esc(m.dur) + '</span><span>评分 ' + esc(m.rate) + '</span></div>' +
+          '<p>' + esc(m.desc) + '</p>' +
+          '<div class="card-foot">' +
+            '<button class="like" type="button" aria-pressed="false" data-like="' + m.id + '">♡ 想看 <span class="like-num">' + m.likes + '</span></button>' +
+            '<button class="book-btn" type="button" data-book="' + m.title + '">查看场次</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join("");
+
+    note.textContent = "当前显示 " + list.length + " 部影片" + (activeType === "all" ? "" : "（类型：" + activeType + "）") + (kw ? "，关键词“" + searchInput.value.trim() + "”。" : "。");
+  }
+
+  /* 点赞 */
+  grid.addEventListener("click", function(e){
+    var likeBtn = e.target.closest("[data-like]");
+    if(likeBtn){
+      var isLiked = likeBtn.getAttribute("aria-pressed") === "true";
+      var numEl = likeBtn.querySelector(".like-num");
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = isLiked ? n - 1 : n + 1;
+      likeBtn.setAttribute("aria-pressed", String(!isLiked));
+      likeBtn.classList.toggle("is-liked", !isLiked);
+      likeBtn.innerHTML = (isLiked ? "♡ 想看 " : "♥ 已想看 ") + '<span class="like-num">' + numEl.textContent + "</span>";
+      toast(isLiked ? "已取消想看" : "已加入想看清单，共 " + numEl.textContent + " 人想看");
+      return;
+    }
+    var bookBtn = e.target.closest("[data-book]");
+    if(bookBtn){
+      toast("《" + bookBtn.getAttribute("data-book") + "》场次详情已展开提示");
+    }
+  });
+
+  /* 筛选 */
+  filters.addEventListener("click", function(e){
+    var chip = e.target.closest(".chip");
+    if(!chip) return;
+    Array.prototype.forEach.call(filters.querySelectorAll(".chip"), function(c){
+      c.classList.remove("is-active");
+      c.setAttribute("aria-pressed", "false");
+    });
+    chip.classList.add("is-active");
+    chip.setAttribute("aria-pressed", "true");
+    activeType = chip.getAttribute("data-type");
+    render();
+  });
+  Array.prototype.forEach.call(filters.querySelectorAll(".chip"), function(c){
+    c.setAttribute("aria-pressed", c.classList.contains("is-active") ? "true" : "false");
+  });
+
+  searchInput.addEventListener("input", render);
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.textContent = open ? "✕ 收起" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute("aria-current", a.getAttribute("href") === "#" + en.target.id ? "true" : "false");
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* toast */
+  var toastEl = document.getElementById("toast");
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ toast("页面链接已复制，可分享给朋友"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); done(); }catch(err){ toast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title:"褔利影院一区", text:"到店指南与交通路线", url:window.location.href})
+        .catch(function(){});
+    }else{
+      toast("已生成分享提示：褔利影院一区 · 文化路 88 号生活广场 5 层");
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "褔利影院一区",
+  "description": "褔利影院一区品牌官网，提供最新排片查询、在线选座购票、会员权益、观影指南与影院地址交通信息。",
+  "url": "https://www.fuli-cinema-1qu.example/",
+  "telephone": "400-000-1q00",
+  "openingHours": "Mo-Su 09:00-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "文化路 88 号生活广场 5 层",
+    "addressCountry": "CN"
+  },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "激光 4K 放映", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "沉浸式环绕声", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "无障碍影厅", "value": true }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1200"
+  }
+}
+</script>
+</body>
+</html>

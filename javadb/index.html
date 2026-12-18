@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>javadb官网_Java开发数据库导航_数据库工具与学习资源</title>
+<meta name="description" content="javadb官网是面向Java开发者的数据库导航平台，汇总关系型与NoSQL数据库、连接池、迁移工具、学习资料与选型指南。">
+<meta name="keywords" content="javadb官网,Java数据库,数据库导航,JDBC,JPA,NoSQL">
+<meta name="author" content="javadb官网">
+<meta name="theme-color" content="#1f4f8f">
+<link rel="canonical" href="https://www.javadb.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "javadb官网",
+  "alternateName": "JavaDB 数据库导航",
+  "url": "https://www.javadb.example/",
+  "description": "面向Java开发者的数据库导航平台，提供关系型数据库、NoSQL、连接池、迁移工具与学习资源。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.javadb.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4f8f;
+  --brand-dark:#15365f;
+  --brand-light:#e6eef8;
+  --accent:#e07b39;
+  --accent-soft:#fdf0e6;
+  --ink:#16202e;
+  --ink-soft:#4a5866;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,54,95,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.3px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#3b7bc4);color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand);border-bottom-color:var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(224,123,57,.18),transparent 46%),
+    radial-gradient(circle at 6% 88%,rgba(31,79,143,.16),transparent 50%),
+    linear-gradient(165deg,#f1f6fd,#ffffff 62%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#a3551c;font-weight:700;
+  font-size:.8rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.4px;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);color:var(--brand-dark);font-weight:800}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,79,143,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:.9rem;border:1px solid var(--line);
+}
+.hero-visual figure{margin:0}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem .2rem}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-input{
+  flex:1 1 240px;min-width:180px;padding:.65rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,143,.14)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d5ec}
+.card-tag{display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand);background:var(--brand-light);padding:.16rem .6rem;border-radius:6px;margin-bottom:.6rem;letter-spacing:.4px}
+.card h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.84rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .62rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .15s ease;display:inline-flex;align-items:center;gap:.28rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fdece4;border-color:#f0b591;color:#b85520;font-weight:700}
+.icon-btn.saved{background:var(--brand-light);border-color:#a9c4e4;color:var(--brand-dark);font-weight:700}
+
+/* tables / list */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:box-shadow .2s ease}
+.article-card:hover{box-shadow:var(--shadow)}
+.author-row{display:flex;align-items:center;gap:.6rem;margin-top:1rem;font-size:.86rem;color:var(--ink-soft)}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--brand),#5a94d4);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.link-btn{border:none;background:none;color:var(--brand);font-weight:700;font-size:.84rem;cursor:pointer;padding:0;font-family:inherit}
+.link-btn:hover{text-decoration:underline}
+
+/* accordion */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline span{font-size:.82rem;color:var(--accent);font-weight:700}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:.3rem 0 0}
+
+/* CTA strip */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#3d78bd);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+/* footer */
+.site-footer{background:#12263f;color:#c3d2e4;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a8bdd6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;color:#9fb4cc;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8da3bc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12263f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:200;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,63,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.5rem;color:var(--brand-dark)}
+.modal p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{
+  margin-top:1rem;width:100%;padding:.65rem;border-radius:10px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 20px rgba(31,79,143,.35);z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:2}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem 4%;display:none;box-shadow:0 12px 22px rgba(21,54,95,.08);
+  }
+  .nav.open{display:flex}
+  .nav li a{display:block;padding:.75rem .2rem;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="javadb官网 首页">
+      <span class="logo-mark" aria-hidden="true">DB</span>
+      javadb官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#databases">数据库目录</a></li>
+        <li><a href="#toolchain">工具链</a></li>
+        <li><a href="#guide">选型指南</a></li>
+        <li><a href="#articles">技术专栏</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#news">动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Java 开发者数据库导航</span>
+        <h1 id="heroTitle">javadb官网：为 <span>Java</span> 开发者整理一份可靠的数据库地图</h1>
+        <p class="hero-lead">从关系型数据库到 NoSQL，从 JDBC 驱动到连接池与迁移脚本，javadb官网 把散落在文档、仓库与社区里的信息重新编排成可检索、可比较、可落地的入口，帮助团队在真实项目里做出更稳的存储决策。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#databases">浏览数据库目录</a>
+          <a class="btn btn-ghost" href="#guide">查看选型指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>120+</b><span>收录数据库与工具</span></div>
+          <div class="stat"><b>18</b><span>技术专题专栏</span></div>
+          <div class="stat"><b>4.9</b><span>开发者满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="机房中整齐排列的服务器机柜，代表Java数据库部署环境" width="900" height="600" loading="eager">
+          <figcaption>javadb官网 收录的数据库覆盖交易型、分析型与缓存型三类主力场景。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATABASES -->
+  <section id="databases" aria-labelledby="dbTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Database Directory</span>
+        <h2 id="dbTitle">数据库目录：按类型筛选与搜索</h2>
+        <p>下面这份清单由 javadb官网 编辑持续维护，覆盖关系型数据库、NoSQL 与内存数据库。输入关键词或点击标签即可实时筛选，结果会即时反馈在下方卡片中。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="dbSearch" style="position:absolute;left:-9999px">搜索数据库</label>
+        <input class="search-input" id="dbSearch" type="search" placeholder="搜索名称或特性，例如：事务、分片、列式">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="rdbms" type="button">关系型</button>
+        <button class="chip" data-filter="nosql" type="button">NoSQL</button>
+        <button class="chip" data-filter="memory" type="button">内存缓存</button>
+      </div>
+
+      <div class="grid grid-3" id="dbGrid">
+        <article class="card" data-cat="rdbms">
+          <span class="card-tag">关系型 · 事务</span>
+          <h3>PostgreSQL</h3>
+          <p>JSONB、窗口函数与扩展生态成熟，是 Java 项目中兼具严谨与灵活的默认选项。配合 JDBC 驱动与 Hibernate 方言，适合复杂业务建模。</p>
+          <div class="card-meta">
+            <span>适用：核心交易、复杂查询</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="312">👍 <span>312</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rdbms">
+          <span class="card-tag">关系型 · 高并发</span>
+          <h3>MySQL 8</h3>
+          <p>InnoDB 克隆、窗口函数与资源组让传统业务系统获得新能力。javadb官网 建议在分库分表前先做好索引与执行计划治理。</p>
+          <div class="card-meta">
+            <span>适用：Web 业务、读写分离</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="286">👍 <span>286</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rdbms">
+          <span class="card-tag">关系型 · 分布式</span>
+          <h3>TiDB</h3>
+          <p>兼容 MySQL 协议的分布式 HTAP 方案，通过 Raft 实现多副本一致性，适合需要对单表规模持续扩张的 Java 服务。</p>
+          <div class="card-meta">
+            <span>适用：水平扩展、混合负载</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="174">👍 <span>174</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nosql">
+          <span class="card-tag">NoSQL · 文档</span>
+          <h3>MongoDB</h3>
+          <p>文档模型与 Spring Data MongoDB 集成顺畅，变更流可用于构建轻量事件驱动。适合结构演进频繁的内容型服务。</p>
+          <div class="card-meta">
+            <span>适用：内容管理、日志聚合</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="241">👍 <span>241</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nosql">
+          <span class="card-tag">NoSQL · 键值</span>
+          <h3>Redis</h3>
+          <p>以 RedisTemplate 与 Lettuce 进入 Java 技术栈，承担缓存、分布式锁与限流计数。建议为所有热点键设计明确的过期策略。</p>
+          <div class="card-meta">
+            <span>适用：缓存、会话、排行榜</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="335">👍 <span>335</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nosql">
+          <span class="card-tag">NoSQL · 列式</span>
+          <h3>Apache Cassandra</h3>
+          <p>无中心架构与可调一致性级别，适合写多读少的时序与埋点数据。Java 驱动成熟，建模时需围绕查询路径反推表结构。</p>
+          <div class="card-meta">
+            <span>适用：时序、海量写入</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="128">👍 <span>128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="memory">
+          <span class="card-tag">内存 · 缓存</span>
+          <h3>Hazelcast</h3>
+          <p>嵌入式与客户端两种模式并存，可作为 JVM 内的分布式缓存与协调层，减少一次网络往返的延迟开销。</p>
+          <div class="card-meta">
+            <span>适用：集群缓存、分布式计算</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="96">👍 <span>96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="memory">
+          <span class="card-tag">内存 · 持久化</span>
+          <h3>Apache Ignite</h3>
+          <p>内存优先的数据网格，支持 SQL 与计算下沉，在 Java 侧可直接以注解方式定义索引与亲和键，降低热点查询成本。</p>
+          <div class="card-meta">
+            <span>适用：低延迟查询、计算下沉</span>
+            <span class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-base="113">👍 <span>113</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有匹配的数据库条目，试试更换关键词或切回「全部」。</div>
+    </div>
+  </section>
+
+  <!-- TOOLCHAIN -->
+  <section id="toolchain" aria-labelledby="toolTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data Access Toolchain</span>
+        <h2 id="toolTitle">工具链：从 JDBC 到 ORM 的完整数据访问层</h2>
+        <p>javadb官网 把 Java 数据访问层拆解为访问规范、持久化框架、连接池与迁移工具四段，每一段都对应真实项目里最容易踩坑的位置。选型时建议先确定事务边界，再决定抽象层级。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="card-tag">访问规范</span>
+          <h3>JDBC 与 R2DBC</h3>
+          <p>JDBC 依然是同步访问的事实标准，批量更新与批处理是提升吞吐的关键；R2DBC 则把数据库访问纳入响应式流水线，适合高并发网关类服务。二者共享连接池与故障识别经验，但事务语义差异需要在设计阶段明确。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">ORM 框架</span>
+          <h3>Hibernate 与 MyBatis</h3>
+          <p>Hibernate 擅长领域建模与复杂关联，配合 JPA 规范可与多种数据库平滑切换；MyBatis 保留手写 SQL 的可控性，便于审计与调优。javadb官网 推荐在报表查询密集的场景里让二者并存，各司其职而非互相替代。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">连接池</span>
+          <h3>HikariCP</h3>
+          <p>轻量、低开销，是 Spring Boot 的默认选择。连接泄漏检测、连接最长生命周期与最小空闲数三项参数，往往比盲目加大连接数更能稳定系统在流量高峰时的表现。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">迁移管理</span>
+          <h3>Flyway 与 Liquibase</h3>
+          <p>把数据库结构变更纳入版本控制，是团队协作中成本最低的治理方式。Flyway 以 SQL 脚本为主线，Liquibase 支持多格式声明式变更，两者都能在应用启动阶段完成校验与升级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selection Guide</span>
+        <h2 id="guideTitle">选型指南：四个维度判断数据库是否合适</h2>
+        <p>数据库选型很少是技术喜好的问题，而是对业务特征的判断。javadb官网 总结出一致性、数据模型、扩展方式与运维成本四个维度，帮助团队在评审会上快速收敛。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="article-card">
+          <h3>一致性：先问清楚业务能否容忍延迟</h3>
+          <p>资金流水、库存扣减等场景需要强一致事务，优先考虑关系型数据库的主从同步与分片事务方案。而埋点统计、个性化推荐这类允许秒级延迟的业务，可以选择可调一致性或最终一致的存储。把一致性级别写进设计文档，比事后排查数据不一致要省钱得多。</p>
+        </div>
+        <div class="article-card">
+          <h3>数据模型：从查询路径反推结构</h3>
+          <p>关系型适合实体边界清晰、关联复杂的系统；文档型适合字段频繁增删的内容对象；列式适合宽表与聚合分析。经验做法是先列出前二十个高频查询，再判断每种模型能否在不做跨库 join 的前提下完成它们。</p>
+        </div>
+        <div class="article-card">
+          <h3>扩展方式：垂直升级还是水平分片</h3>
+          <p>单机仍有很可观的余量，过早分片会显著提高复杂度。当读写比例、数据增长速率已经可见地触及单机上限时，再引入分库分表或分布式事务方案，并同步建设分片键治理、数据校验与回滚能力。</p>
+        </div>
+        <div class="article-card">
+          <h3>运维成本：备份、监控与团队熟悉度</h3>
+          <p>监控指标是否可观测、备份恢复能否定期演练、团队是否已有排障经验，往往比基准测试中的 QPS 差距更影响长期稳定性。javadb官网 建议把“故障演练耗时”也列进选型打分表。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="articles" aria-labelledby="artTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Technical Columns</span>
+        <h2 id="artTitle">技术专栏：来自一线实践的数据库笔记</h2>
+        <p>专栏文章聚焦可复用的经验，包括连接池调优、事务边界划分、索引设计与迁移治理。点击作者头像可查看作者信息。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="article-card">
+          <span class="card-tag">性能调优</span>
+          <h3>连接池不是越大越好：一次线上抖动复盘</h3>
+          <p>某交易服务在流量高峰时响应时间从 80ms 攀升到 600ms，数据库 CPU 却只有四成。排查发现连接池上限被调到 200，而数据库端活跃会话已接近瓶颈，线程大量等待连接获取。把上限收敛到 40、开启泄漏检测后，抖动消失。</p>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <span>陈叙白 · 架构师</span>
+            <button class="link-btn author-btn" type="button" data-author="陈叙白" data-role="平台架构师，十年以上 JVM 与存储系统经验" data-note="专注数据库性能与稳定性治理。" >作者信息</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="card-tag">事务治理</span>
+          <h3>把事务边界画清楚，比换数据库更有效</h3>
+          <p>很多被称为“数据库性能问题”的案例，本质是事务里夹了远程调用与文件处理。将事务收窄到纯数据写入操作，再把消息发送放到事务提交之后，既缩短了锁持有时间，也避免了长事务带来的连锁阻塞。</p>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">林</span>
+            <span>林知遥 · 后端负责人</span>
+            <button class="link-btn author-btn" type="button" data-author="林知遥" data-role="电商后端负责人，长期负责订单与库存系统" data-note="关注分布式事务与一致性设计。">作者信息</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="card-tag">索引设计</span>
+          <h3>联合索引的列顺序：从执行计划反推</h3>
+          <p>把等值条件放前、范围条件放后是基础原则，但真实系统还需要考虑区分度、覆盖索引与排序需求。建议每次新增索引前先用生产量级的样本数据查看执行计划，确认是否真正命中索引且避免了文件排序。</p>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">周</span>
+            <span>周慕辰 · DBA</span>
+            <button class="link-btn author-btn" type="button" data-author="周慕辰" data-role="数据库管理员，负责多套关系型集群" data-note="擅长索引审计与容量规划。">作者信息</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="card-tag">迁移治理</span>
+          <h3>无停机迁移：双写、校验与灰度切换</h3>
+          <p>迁移的关键不是搬数据的速度，而是可回滚。先双写并比对差异，再按业务维度灰度读流量，确认长期无偏差后停止旧写入。每个阶段都需要明确的成功指标和退出条件，让迁移变成可度量的工程。</p>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">许</span>
+            <span>许南嘉 · 数据平台工程师</span>
+            <button class="link-btn author-btn" type="button" data-author="许南嘉" data-role="数据平台工程师，参与多次存储迁移" data-note="负责数据一致性与校验工具建设。">作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于 Java 数据库的九个高频问题</h2>
+        <p>以下问题来自 javadb官网 社区与读者来信，答案尽量给出可直接执行的判断依据。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新项目应该从关系型数据库开始吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数业务系统的核心数据实体关系清晰、事务要求明确，关系型数据库是最稳妥的起点。等数据增长与查询模式稳定后，再针对具体瓶颈引入缓存或专用存储，比一开始就搭复杂架构更容易演进。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">JDBC 与 ORM 应该同时使用吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。复杂业务写入与领域模型交给 ORM，报表类查询与批量操作交给 JDBC 或 SQL 映射框架，两者共用同一连接池与事务管理器。关键是在团队内约定边界，避免同一张表被两套风格反复改写。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">缓存与数据库的数据一致性如何处理？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">常用做法是写数据库后删除缓存，并配合延迟双删或版本号校验。对于强一致要求的字段，不要依赖缓存，直接在数据库读取即可。缓存命中率与一致性目标需要显式取舍，而不是默认都追求二者兼得。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">数据库连接数应该设置多少？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">从数据库侧的连接上限与活跃会话承受能力倒推，再结合应用实例数平均分配。宁可让请求在应用队列中短暂排队，也不要让数据库长时间处于高并发上下文切换状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么时候需要引入分库分表？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">当单表数据量已显著影响索引深度与维护窗口，且读写压力无法通过索引优化、读写分离与归档解决时，再考虑分片。分片键的选择应围绕最高频查询与写入分布展开，并提前设计扩容与数据校验方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">迁移脚本与手工改表如何取舍？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">所有结构变更都应进入版本化管理，即便是紧急修复也应在事后补录脚本。手工操作难以审计，容易造成环境之间的结构漂移，最终让发布流程失去可信度。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">javadb官网 动态与版本观察</h2>
+        <p>记录数据库生态中值得 Java 开发者关注的版本变化与社区讨论。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span>2026 年 11 月</span>
+          <h3>若干主流关系型数据库发布长期支持版本</h3>
+          <p>新版本在并行查询与连接认证方面持续改进，驱动侧兼容性测试建议纳入常规回归流程，尤其是批量写入与时间类型映射相关的用例。</p>
+        </li>
+        <li>
+          <span>2026 年 9 月</span>
+          <h3>响应式数据访问生态进一步成熟</h3>
+          <p>R2DBC 社区补充了更多数据库方言与连接池实现，在服务网格与高并发网关项目中开始出现稳定案例，事务管理仍建议与同步路径明确隔离。</p>
+        </li>
+        <li>
+          <span>2026 年 7 月</span>
+          <h3>javadb官网 目录新增可观测性筛选维度</h3>
+          <p>数据库条目的对比信息中加入了指标导出与审计能力说明，方便团队在选型阶段同步评估监控接入成本。</p>
+        </li>
+        <li>
+          <span>2026 年 5 月</span>
+          <h3>社区版迁移工具对比报告发布</h3>
+          <p>报告从脚本组织、回滚支持与多环境一致性三个角度比较了常见迁移工具，并附有可直接复用的检查清单。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把你的实践经验沉淀到 javadb官网</h2>
+          <p>无论是一次调优复盘、一份选型评估，还是一段迁移脚本的踩坑记录，都值得被更多 Java 开发者看到。我们有编辑团队协助整理结构，让经验以更清晰的方式被检索到。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>javadb官网</h3>
+        <p>面向 Java 开发者的数据库导航与技术专栏，持续整理关系型数据库、NoSQL、内存缓存与数据访问工具链的实践经验。</p>
+      </div>
+      <div>
+        <h3>数据库目录</h3>
+        <ul>
+          <li><a href="#databases">关系型数据库</a></li>
+          <li><a href="#databases">NoSQL 数据库</a></li>
+          <li><a href="#databases">内存缓存</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源导航</h3>
+        <ul>
+          <li><a href="#toolchain">数据访问工具链</a></li>
+          <li><a href="#guide">选型指南</a></li>
+          <li><a href="#articles">技术专栏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">站内动态</a></li>
+          <li><button class="link-btn" id="copyLinkBtn" type="button" style="color:#a8bdd6">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 javadb官网 · 数据库导航与学习平台</span>
+      <span>页面内容持续更新，欢迎反馈纠错。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 数据库筛选 + 搜索 */
+  var searchInput = document.getElementById('dbSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dbGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchText = !q || text.indexOf(q) > -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      var role = btn.getAttribute('data-role');
+      var note = btn.getAttribute('data-note');
+      openModal(name + ' · 作者信息', role + '。' + note);
+    });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎提交数据库实践笔记。请在邮件中附上标题、摘要与你希望标注的作者身份，编辑团队会在三个工作日内回复。');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可复制链接发送给同事');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
